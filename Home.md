@@ -13,14 +13,6 @@ Large Language Models(LLM) have taken the "AI" and "NLP" community the Whole Wor
 
 ***
 
-| Date     | paper | Publication | Company/Institute | Keywords |
-| -------- | ----- | ----------- | ----------------- | -------- |
-| Date     | paper | Publication | Company/Institute | Keywords |
-| Date     | paper | Publication | Company/Institute | Keywords |
-| Date     | paper | Publication | Company/Institute | Keywords |
-| Date     | paper | Publication | Company/Institute | Keywords |
-
-
 Date | keywords | Institute | Paper | Publication
 -- | -- | -- | -- | --
 2017-06 | Transformers | Google | [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf) | NeurIPS
