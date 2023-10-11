@@ -31,7 +31,6 @@ Date | keywords | Institute | Paper | Publication
 
 Category | model | Release Time | Size(B) | Link
 -- | -- | -- | -- | --
-
 Publicly Accessbile | T5 | 2019/10 | 11 | [Paper](https://arxiv.org/abs/1910.10683)
-mT5 | 2021/03 | 13 | [Paper](https://arxiv.org/abs/2010.11934)
-PanGu-α | 2021/05 | 13 | [Paper](https://arxiv.org/abs/2104.12369)
+Publicly Accessbile |mT5 | 2021/03 | 13 | [Paper](https://arxiv.org/abs/2010.11934)
+Publicly Accessbile |PanGu-α | 2021/05 | 13 | [Paper](https://arxiv.org/abs/2104.12369)
