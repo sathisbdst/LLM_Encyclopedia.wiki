@@ -29,6 +29,7 @@ Date | keywords | Institute | Paper | Publication
 2021-01 | Switch Transformers | Google | [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/pdf/2101.03961.pdf) | JMLR
 
 
+
 Category | model | Release Time | Size(B) | Link
 -- | -- | -- | -- | --
 Publicly Accessbile | T5 | 2019/10 | 11 | [Paper](https://arxiv.org/abs/1910.10683)
