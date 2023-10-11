@@ -27,12 +27,9 @@ Release Date | keywords | Institute | Paper | Category | Size(B)
 2020-01 | Scaling Law | OpenAI | [Scaling Laws for Neural Language Models](https://arxiv.org/pdf/2001.08361.pdf) | Publicly Accessbile | 
 2020-05 | GPT 3.0 | OpenAI | [Language models are few-shot learners](https://papers.nips.cc/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf) | Publicly Accessbile | 
 2021-01 | Switch Transformers | Google | [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/pdf/2101.03961.pdf) | Publicly Accessbile |  
+2021-03 | mT5 | Google | [mT5: A massively multilingual pre-trained text-to-text transformer](https://arxiv.org/abs/2010.11934) | Publicly Accessbile |  13
+2021-01 | PanGu-α | Huawei | [PANGU-α: LARGE-SCALE AUTOREGRESSIVE PRETRAINED CHINESE LANGUAGE MODELS WITH AUTO-PARALLEL COMPUTATION](https://arxiv.org/abs/2104.12369) | Publicly Accessbile |  13
 
 
 
-Category | model | Release Time | Size(B) | Link
--- | -- | -- | -- | --
-Publicly Accessbile | T5 | 2019/10 | 11 | [Paper](https://arxiv.org/abs/1910.10683)
-Publicly Accessbile |mT5 | 2021/03 | 13 | [Paper](https://arxiv.org/abs/2010.11934)
-Publicly Accessbile |PanGu-α | 2021/05 | 13 | [Paper](https://arxiv.org/abs/2104.12369)
 
