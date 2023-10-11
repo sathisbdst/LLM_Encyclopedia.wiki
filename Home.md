@@ -6,7 +6,7 @@ Large Language Models(LLM) have taken the "AI" and "NLP" community the Whole Wor
 
 [Updated]: 
 
-* Open Source Models: Aquila, Chatglm2, Ultra-LM, 
+* Open Source Models:  
 * Fine Tuning:
 * Deploying Tools: vLLM, Text Generation Inference
 * Prompt Engineering:
